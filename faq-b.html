@@ -12,48 +12,44 @@
 html,body{margin:0;padding:0;background:#fff}
 body{color:#0A0A0A;font-family:"Open Sans",Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body.ar{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif}
-body.ar .label,body.ar .num{letter-spacing:0}
 [data-l]{display:none}
+.fq{background:#fff;color:#0A0A0A}
+.fq-in{max-width:720px;margin:0 auto;padding:20px 16px 44px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:13px;border-bottom:1px solid #0A0A0A}
+.label{font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+body.ar .label{font-size:13.5px;font-weight:600;letter-spacing:0}
+.sw{display:flex;align-items:center;direction:ltr}
+.sw button{font:inherit;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;padding:5px 2px;margin:0 5px;color:#9A9A9A;cursor:pointer;border-bottom:1px solid transparent}
+.sw button.on{color:#0A0A0A;border-bottom-color:#0A0A0A}
+.sw span{color:#D8D8D8;font-size:10.5px}
+.grid{display:grid;grid-template-columns:1fr}
+.item{padding:15px 0 16px;border-bottom:1px solid #EDEDED}
+.q{margin:0;font-family:"Playfair Display",Georgia,serif;font-size:20px;font-weight:500;line-height:1.28}
+.a{margin:7px 0 0;font-size:14.5px;line-height:1.58;color:#3A3A3A}
+body.ar .q{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;font-size:18.5px;line-height:1.45;font-weight:600}
+body.ar .a{font-size:14.5px;line-height:1.75}
+.cta{display:inline-flex;align-items:center;gap:9px;margin-top:24px;color:#0A0A0A;text-decoration:none;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #0A0A0A;padding-bottom:6px}
+body.ar .cta{letter-spacing:0;font-size:13.5px;font-weight:600}
+body.ar .cta .arw{transform:scaleX(-1)}
+@media (min-width:601px){
+ .fq-in{padding:30px 22px 44px}
+ .item{padding:18px 0 20px}
+ .q{font-size:26px;line-height:1.24}
+ .a{font-size:16px;line-height:1.62;margin-top:9px}
+ body.ar .q{font-size:21px;line-height:1.42}
+ body.ar .a{font-size:16px;line-height:1.8}
+}
 .bar{background:#0A0A0A;color:#fff;display:flex;align-items:center;justify-content:space-between;height:48px;padding:0 18px}
 .bar b{font-weight:400;font-size:21px;letter-spacing:-.02em;line-height:1}
 .bar i{font-style:normal;font-size:10px;font-weight:600;letter-spacing:.22em;color:#9C9C9C}
 .tag{padding:12px 18px 0;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#B6B6B6}
 body.ar .tag{letter-spacing:0;font-size:11.5px}
-.wrap{max-width:780px;margin:0 auto;padding:22px 18px 56px}
-.head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:14px;border-bottom:1px solid #0A0A0A}
-.label{font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
-body.ar .label{font-size:13.5px;font-weight:600}
-.sw{display:flex;align-items:center;direction:ltr}
-.sw button{font:inherit;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;padding:5px 2px;margin:0 5px;color:#9A9A9A;cursor:pointer;border-bottom:1px solid transparent}
-.sw button.on{color:#0A0A0A;border-bottom-color:#0A0A0A}
-.sw span{color:#D8D8D8;font-size:10.5px}
-.cta{display:inline-flex;align-items:center;gap:9px;margin-top:26px;color:#0A0A0A;text-decoration:none;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #0A0A0A;padding-bottom:6px}
-body.ar .cta{letter-spacing:0;font-size:13.5px;font-weight:600}
-body.ar .cta .arw{transform:scaleX(-1)}
-</style><style>
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));column-gap:52px}
-.item{padding:16px 0 17px;border-bottom:1px solid #EDEDED}
-.q{margin:0;font-family:"Playfair Display",Georgia,serif;font-size:21px;font-weight:500;line-height:1.28}
-.a{margin:8px 0 0;font-size:14.5px;line-height:1.66;color:#3A3A3A}
-body.ar .q{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;font-size:19px;line-height:1.5;font-weight:600}
-body.ar .a{font-size:14.5px;line-height:1.8}
-@media (min-width:761px){
- .wrap{max-width:940px}
- .item{padding:18px 0 20px}
- .q{font-size:23px;line-height:1.24}
- .a{font-size:15.5px;line-height:1.66}
- body.ar .q{font-size:20px}
- body.ar .a{font-size:15.5px;line-height:1.8}
-}
-@media (max-width:480px){
- .wrap{padding:18px 16px 48px}
- .item{padding:14px 0 15px}
- .q{font-size:20px;line-height:1.3}
- .a{margin-top:7px;font-size:14px;line-height:1.62}
- body.ar .q{font-size:18px}
- body.ar .a{font-size:13.8px;line-height:1.78}
-}
-</style></head><body><div class="bar"><b>h.</b><i>B</i></div><div class="tag"><span data-l="ar">نسخة B · شبكة بعمودين</span><span data-l="en">Version B · two-column grid</span></div><div class="wrap"><div class="head"><span class="label"><span data-l="ar">قبل ما نبدأ</span><span data-l="en">Before we start</span></span><div class="sw"><button type="button" data-set="ar" class="on">عربي</button><span>/</span><button type="button" data-set="en">EN</button></div></div><div class="grid"><div class="item"><h3 class="q"><span data-l="ar">بتصوّر عندي ولا أبعتلك المنتجات؟</span><span data-l="en">Do you shoot at my place, or do I send you the products?</span></h3><p class="a"><span data-l="ar">الاتنين ينفعوا. أقدر أجي عندك في القاهرة، أو تبعت المنتجات وأنا أرجّعها لك تاني.</span><span data-l="en">Both work. I can come to you in Cairo, or you send the products and I send them back.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">التسليم بياخد قد إيه؟</span><span data-l="en">How long does delivery take?</span></h3><p class="a"><span data-l="ar">بيعتمد على عدد المنتجات و الريتاتش سواء basic او high-end وبعدها بنحدد وقت متوقع و مكتوب بعقد قبل ما نبدأ .</span><span data-l="en">It depends on the number of products and whether the retouching is basic or high-end. After that we agree a timeline, in writing and in a contract, before we start.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">باخد إيه من الملفات، وبأي مقاسات؟</span><span data-l="en">What files do I get, and in what sizes?</span></h3><p class="a"><span data-l="ar">ملفات نهائية باعلى جوده ، ومعاها نسخ بحجم مناسب للويب سايت او اى سوشيال ميديا .</span><span data-l="en">Final files at the highest quality, plus copies sized for your website or any social media.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">فيه كام مرة تعديل؟</span><span data-l="en">How many revision rounds?</span></h3><p class="a"><span data-l="ar">بنكمل لحد ما المنتج يطلع صح. اللي مطلوب إننا نثبت كل شئ من الأول، عشان منرجعش نعيد إضاءة صورة اتوافق عليها.</span><span data-l="en">We keep going until the product is right. What I ask is that everything is settled from the start, so we are not re-lighting a shot that was already approved.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">فيه حد أدنى لعدد المنتجات؟</span><span data-l="en">Is there a minimum number of products?</span></h3><p class="a"><span data-l="ar">مفيش حد أدنى، منتج واحد ينفع. العدد بيفرق في السعر، فقولي كام منتج وأنا اسعر ليك .</span><span data-l="en">No minimum, one product is fine. The number changes the price, so tell me how many and I will price it for you.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">السعر كام؟</span><span data-l="en">What does it cost?</span></h3><p class="a"><span data-l="ar">مفيش لستة أسعار ثابته ، لأن الساعة مختلفه مثلا عن نجفة مش نفس الشغل. ابعتلى نوع منتجك والعدد، وأنا أرد عليك .</span><span data-l="en">There is no fixed price list, because a watch is not the same work as a chandelier. Send me your product type and the quantity, and I will come back to you.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">بتشتغل بره القاهرة؟</span><span data-l="en">Do you work outside Cairo?</span></h3><p class="a"><span data-l="ar">أيوه. أغلب الشغل بيسافر بالشحن، معظم المحافظات.</span><span data-l="en">Yes. Most of the work travels by courier, to most governorates.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">تقدر تشتغل من صور موبايل عندي؟</span><span data-l="en">Can you work from phone photos I already have?</span></h3><p class="a"><span data-l="ar">أيوه. ابعتلي صورة واحدة جوده عالية وأنا هشتغل عليها ولو مش نفس التصوير الحقيقي هقولك بصراحة لو الصورة مش كفاية نبدأ منها.</span><span data-l="en">Yes. Send me one high-quality photo and I will work on it. If it is not the same as a real shoot, I will tell you honestly whether the photo is good enough to start from.</span></p></div></div><a class="cta" href="https://www.haniaziz.com/book-a-shoot"><span data-l="ar">احجز تصويرك</span><span data-l="en">Book a shoot</span><span class="arw">→</span></a></div><script>
+</style>
+</head>
+<body>
+<div class="bar"><b>h.</b><i>B</i></div><div class="tag"><span data-l="ar">نسخة B · أسئلة مفتوحة</span><span data-l="en">Version B · open list</span></div>
+<div class="fq"><div class="fq-in"><div class="head"><span class="label"><span data-l="ar">قبل ما نبدأ</span><span data-l="en">Before we start</span></span><div class="sw"><button type="button" data-set="ar" class="on">عربي</button><span>/</span><button type="button" data-set="en">EN</button></div></div><div class="grid"><div class="item"><h3 class="q"><span data-l="ar">بتصوّر عندي ولا أبعتلك المنتجات؟</span><span data-l="en">Do you shoot at my place, or do I send you the products?</span></h3><p class="a"><span data-l="ar">الاتنين ينفعوا. أقدر أجي عندك في القاهرة، أو تبعت المنتجات وأنا أرجّعها لك تاني.</span><span data-l="en">Both work. I can come to you in Cairo, or you send the products and I send them back.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">التسليم بياخد قد إيه؟</span><span data-l="en">How long does delivery take?</span></h3><p class="a"><span data-l="ar">بيعتمد على عدد المنتجات و الريتاتش سواء basic او high-end وبعدها بنحدد وقت متوقع و مكتوب بعقد قبل ما نبدأ .</span><span data-l="en">It depends on the number of products and whether the retouching is basic or high-end. After that we agree a timeline, in writing and in a contract, before we start.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">باخد إيه من الملفات، وبأي مقاسات؟</span><span data-l="en">What files do I get, and in what sizes?</span></h3><p class="a"><span data-l="ar">ملفات نهائية باعلى جوده ، ومعاها نسخ بحجم مناسب للويب سايت او اى سوشيال ميديا .</span><span data-l="en">Final files at the highest quality, plus copies sized for your website or any social media.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">فيه كام مرة تعديل؟</span><span data-l="en">How many revision rounds?</span></h3><p class="a"><span data-l="ar">بنكمل لحد ما المنتج يطلع صح. اللي مطلوب إننا نثبت كل شئ من الأول، عشان منرجعش نعيد إضاءة صورة اتوافق عليها.</span><span data-l="en">We keep going until the product is right. What I ask is that everything is settled from the start, so we are not re-lighting a shot that was already approved.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">فيه حد أدنى لعدد المنتجات؟</span><span data-l="en">Is there a minimum number of products?</span></h3><p class="a"><span data-l="ar">مفيش حد أدنى، منتج واحد ينفع. العدد بيفرق في السعر، فقولي كام منتج وأنا اسعر ليك .</span><span data-l="en">No minimum, one product is fine. The number changes the price, so tell me how many and I will price it for you.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">السعر كام؟</span><span data-l="en">What does it cost?</span></h3><p class="a"><span data-l="ar">مفيش لستة أسعار ثابته ، لأن الساعة مختلفه مثلا عن نجفة مش نفس الشغل. ابعتلى نوع منتجك والعدد، وأنا أرد عليك .</span><span data-l="en">There is no fixed price list, because a watch is not the same work as a chandelier. Send me your product type and the quantity, and I will come back to you.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">بتشتغل بره القاهرة؟</span><span data-l="en">Do you work outside Cairo?</span></h3><p class="a"><span data-l="ar">أيوه. أغلب الشغل بيسافر بالشحن، معظم المحافظات.</span><span data-l="en">Yes. Most of the work travels by courier, to most governorates.</span></p></div><div class="item"><h3 class="q"><span data-l="ar">تقدر تشتغل من صور موبايل عندي؟</span><span data-l="en">Can you work from phone photos I already have?</span></h3><p class="a"><span data-l="ar">أيوه. ابعتلي صورة واحدة جوده عالية وأنا هشتغل عليها ولو مش نفس التصوير الحقيقي هقولك بصراحة لو الصورة مش كفاية نبدأ منها.</span><span data-l="en">Yes. Send me one high-quality photo and I will work on it. If it is not the same as a real shoot, I will tell you honestly whether the photo is good enough to start from.</span></p></div></div><a class="cta" href="https://www.haniaziz.com/book-a-shoot"><span data-l="ar">احجز تصويرك</span><span data-l="en">Book a shoot</span><span class="arw">→</span></a></div></div>
+<script>
 (function(){
  var root=document.documentElement;
  function setLang(l){
@@ -69,4 +65,5 @@ body.ar .a{font-size:14.5px;line-height:1.8}
  setLang(location.hash==='#en'?'en':'ar');
 })();
 </script>
-</body></html>
+</body>
+</html>
