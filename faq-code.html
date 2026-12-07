@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Embed code - client questions (final)</title>
+<style>
+body{margin:0;background:#0A0A0A;color:#EDEDED;font-family:"Open Sans",Arial,Helvetica,sans-serif;line-height:1.6}
+.w{max-width:900px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:26px;font-weight:600;margin:0 0 6px}
+.sub{color:#8C8C8C;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:34px}
+ol{padding-inline-start:20px;color:#C9C9C9;font-size:15px}
+li{margin:8px 0}
+b{color:#fff}
+.k{color:#fff;border-bottom:1px solid #3A3A3A}
+pre{background:#111;border:1px solid #262626;padding:16px;overflow-x:auto;font-size:12px;line-height:1.5;color:#CFCFCF;max-height:340px}
+button{font:inherit;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;background:#fff;color:#0A0A0A;border:0;padding:10px 16px;cursor:pointer;margin:14px 0 8px}
+.note{color:#8C8C8C;font-size:13px;margin-top:28px;border-top:1px solid #262626;padding-top:18px}
+</style>
+</head>
+<body>
+<div class="w">
+<h1>Client questions · final version</h1>
+<div class="sub">Embed code for the FAQ page</div>
+<ol>
+<li>In Google Sites: <b>Insert</b> &rarr; <b>Embed</b> &rarr; <b>Embed code</b>, paste the code below, <b>Next</b>, <b>Insert</b>.</li>
+<li>Drag the block to full width, then pull its bottom edge until the height reads <b>1200 px</b> (height, not a ratio).</li>
+<li>Publish. Arabic opens first; the عربي / EN switch sits inside the block.</li>
+</ol>
+<button onclick="navigator.clipboard.writeText(document.getElementById('code').textContent).then(function(){document.getElementById('cp').textContent='Copied';})">Copy code</button>
+<span id="cp" style="font-size:12px;color:#8C8C8C;margin-inline-start:10px"></span>
+<pre id="code">&lt;!doctype html&gt;
+&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Client questions&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Playfair+Display:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{color:#0A0A0A;font-family:&quot;Open Sans&quot;,Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.ar{font-family:&quot;IBM Plex Sans Arabic&quot;,&quot;Segoe UI&quot;,Tahoma,Arial,sans-serif}
+[data-l]{display:none}
+.fq{background:#fff;color:#0A0A0A}
+.fq-in{max-width:720px;margin:0 auto;padding:20px 16px 44px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:13px;border-bottom:1px solid #0A0A0A}
+.label{font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+body.ar .label{font-size:13.5px;font-weight:600;letter-spacing:0}
+.sw{display:flex;align-items:center;direction:ltr}
+.sw button{font:inherit;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;padding:5px 2px;margin:0 5px;color:#9A9A9A;cursor:pointer;border-bottom:1px solid transparent}
+.sw button.on{color:#0A0A0A;border-bottom-color:#0A0A0A}
+.sw span{color:#D8D8D8;font-size:10.5px}
+.grid{display:grid;grid-template-columns:1fr}
+.item{padding:15px 0 16px;border-bottom:1px solid #EDEDED}
+.q{margin:0;font-family:&quot;Playfair Display&quot;,Georgia,serif;font-size:20px;font-weight:500;line-height:1.28}
+.a{margin:7px 0 0;font-size:14.5px;line-height:1.58;color:#3A3A3A}
+body.ar .q{font-family:&quot;IBM Plex Sans Arabic&quot;,&quot;Segoe UI&quot;,Tahoma,Arial,sans-serif;font-size:18.5px;line-height:1.45;font-weight:600}
+body.ar .a{font-size:14.5px;line-height:1.75}
+.cta{display:inline-flex;align-items:center;gap:9px;margin-top:24px;color:#0A0A0A;text-decoration:none;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #0A0A0A;padding-bottom:6px}
+body.ar .cta{letter-spacing:0;font-size:13.5px;font-weight:600}
+body.ar .cta .arw{transform:scaleX(-1)}
+@media (min-width:601px){
+ .fq-in{padding:30px 22px 44px}
+ .item{padding:18px 0 20px}
+ .q{font-size:26px;line-height:1.24}
+ .a{font-size:16px;line-height:1.62;margin-top:9px}
+ body.ar .q{font-size:21px;line-height:1.42}
+ body.ar .a{font-size:16px;line-height:1.8}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;fq&quot;&gt;&lt;div class=&quot;fq-in&quot;&gt;&lt;div class=&quot;head&quot;&gt;&lt;span class=&quot;label&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;قبل ما نبدأ&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Before we start&lt;/span&gt;&lt;/span&gt;&lt;div class=&quot;sw&quot;&gt;&lt;button type=&quot;button&quot; data-set=&quot;ar&quot; class=&quot;on&quot;&gt;عربي&lt;/button&gt;&lt;span&gt;/&lt;/span&gt;&lt;button type=&quot;button&quot; data-set=&quot;en&quot;&gt;EN&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;grid&quot;&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;بتصوّر عندي ولا أبعتلك المنتجات؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Do you shoot at my place, or do I send you the products?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;الاتنين ينفعوا. أقدر أجي عندك في القاهرة، أو تبعت المنتجات وأنا أرجّعها لك تاني.&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Both work. I can come to you in Cairo, or you send the products and I send them back.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;التسليم بياخد قد إيه؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;How long does delivery take?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;بيعتمد على عدد المنتجات و الريتاتش سواء basic او high-end وبعدها بنحدد وقت متوقع و مكتوب بعقد قبل ما نبدأ .&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;It depends on the number of products and whether the retouching is basic or high-end. After that we agree a timeline, in writing and in a contract, before we start.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;باخد إيه من الملفات، وبأي مقاسات؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;What files do I get, and in what sizes?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;ملفات نهائية باعلى جوده ، ومعاها نسخ بحجم مناسب للويب سايت او اى سوشيال ميديا .&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Final files at the highest quality, plus copies sized for your website or any social media.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;فيه كام مرة تعديل؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;How many revision rounds?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;بنكمل لحد ما المنتج يطلع صح. اللي مطلوب إننا نثبت كل شئ من الأول، عشان منرجعش نعيد إضاءة صورة اتوافق عليها.&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;We keep going until the product is right. What I ask is that everything is settled from the start, so we are not re-lighting a shot that was already approved.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;فيه حد أدنى لعدد المنتجات؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Is there a minimum number of products?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;مفيش حد أدنى، منتج واحد ينفع. العدد بيفرق في السعر، فقولي كام منتج وأنا اسعر ليك .&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;No minimum, one product is fine. The number changes the price, so tell me how many and I will price it for you.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;السعر كام؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;What does it cost?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;مفيش لستة أسعار ثابته ، لأن الساعة مختلفه مثلا عن نجفة مش نفس الشغل. ابعتلى نوع منتجك والعدد، وأنا أرد عليك .&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;There is no fixed price list, because a watch is not the same work as a chandelier. Send me your product type and the quantity, and I will come back to you.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;بتشتغل بره القاهرة؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Do you work outside Cairo?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;أيوه. أغلب الشغل بيسافر بالشحن، معظم المحافظات.&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Yes. Most of the work travels by courier, to most governorates.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;item&quot;&gt;&lt;h3 class=&quot;q&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;تقدر تشتغل من صور موبايل عندي؟&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Can you work from phone photos I already have?&lt;/span&gt;&lt;/h3&gt;&lt;p class=&quot;a&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;أيوه. ابعتلي صورة واحدة جوده عالية وأنا هشتغل عليها ولو مش نفس التصوير الحقيقي هقولك بصراحة لو الصورة مش كفاية نبدأ منها.&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Yes. Send me one high-quality photo and I will work on it. If it is not the same as a real shoot, I will tell you honestly whether the photo is good enough to start from.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;a class=&quot;cta&quot; href=&quot;https://www.haniaziz.com/book-a-shoot&quot;&gt;&lt;span data-l=&quot;ar&quot;&gt;احجز تصويرك&lt;/span&gt;&lt;span data-l=&quot;en&quot;&gt;Book a shoot&lt;/span&gt;&lt;span class=&quot;arw&quot;&gt;→&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script&gt;
+(function(){
+ var root=document.documentElement;
+ function setLang(l){
+  root.setAttribute(&#x27;lang&#x27;,l);root.setAttribute(&#x27;dir&#x27;,l===&#x27;ar&#x27;?&#x27;rtl&#x27;:&#x27;ltr&#x27;);
+  document.body.classList.toggle(&#x27;ar&#x27;,l===&#x27;ar&#x27;);
+  var s=document.querySelectorAll(&#x27;[data-l]&#x27;);
+  for(var i=0;i&lt;s.length;i++){s[i].style.display=(s[i].getAttribute(&#x27;data-l&#x27;)===l)?&#x27;inline&#x27;:&#x27;none&#x27;;}
+  var b=document.querySelectorAll(&#x27;.sw button&#x27;);
+  for(var j=0;j&lt;b.length;j++){b[j].classList.toggle(&#x27;on&#x27;,b[j].getAttribute(&#x27;data-set&#x27;)===l);}
+ }
+ var btns=document.querySelectorAll(&#x27;.sw button&#x27;);
+ for(var k=0;k&lt;btns.length;k++){btns[k].onclick=(function(el){return function(){setLang(el.getAttribute(&#x27;data-set&#x27;));};})(btns[k]);}
+ setLang(location.hash===&#x27;#en&#x27;?&#x27;en&#x27;:&#x27;ar&#x27;);
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+<div class="note">The block is white with black text, single column at every width, and the copy is Hani's own wording from the live FAQ page. It links «احجز تصويرك» to /book-a-shoot.<br><br>Measured content height, Arabic and English identical: 320 wide 1190 px, 340 wide 1165, 360 to 414 wide 1089 to 1063, 980 and wider 1134. So a fixed 1200 px height leaves no inner scrollbar anywhere from 320 to 1440. If the editor forces a ratio instead of a pixel height, the ratio would have to be 1200 / width: 3.08 at 390, 1.22 at 980, 0.94 at 1280, 0.83 at 1440. No single ratio works at both phone and desktop widths, because the content height stays about 1100 while the width does not.</div>
+</div>
+</body>
+</html>
