@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home - Hani Aziz</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:#000;font-family:"Open Sans",Arial,sans-serif;overflow-x:hidden;opacity:0;transition:opacity .5s}
+body.ready{opacity:1}body.leaving{opacity:0}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.hd{position:fixed;top:0;left:0;right:0;height:64px;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:#000;color:#fff;transition:background .4s}
+.hd .lg img{height:34px;width:auto}
+.hd nav{display:flex;align-items:center;gap:0;height:100%;margin-left:auto}
+.hd nav>a,.hd nav>.dd>a{display:flex;align-items:center;height:64px;padding:0 15px;font-size:14.67px;text-transform:uppercase;position:relative}
+.hd nav a.on{font-weight:700}
+.hd nav>a:after,.hd nav>.dd>a:after{content:"";position:absolute;left:15px;right:15px;bottom:18px;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.hd nav>a:hover:after,.hd nav>.dd>a:hover:after{transform:scaleX(1)}
+.dd{position:relative;height:100%}
+.dd>a svg{margin-left:5px;width:18px;height:18px;fill:#fff;transition:transform .3s}
+.dd:hover>a svg{transform:rotate(180deg)}
+.dd .menu{position:absolute;top:64px;left:0;background:#000;min-width:230px;padding:6px 0;opacity:0;visibility:hidden;transform:translateY(-6px);transition:.3s}
+.dd:hover .menu{opacity:1;visibility:visible;transform:none}
+.dd .menu a{display:block;padding:11px 20px;font-size:14.67px;text-transform:uppercase;transition:padding .3s,background .3s}
+.dd .menu a:hover{padding-left:28px;background:#111}
+.srch{width:24px;height:24px;margin-left:6px;fill:#fff;flex:none}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:10px}
+.burger span{display:block;height:2px;background:#fff;margin:5px 0}
+.mnav{position:fixed;inset:64px 0 0 0;background:#000;color:#fff;z-index:49;padding:10px 0;overflow:auto;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s}
+.mnav.open{opacity:1;visibility:visible;transform:none}
+.mnav a{display:block;padding:14px 24px;font-size:15px;text-transform:uppercase}
+.mnav a.sub{padding-left:44px;font-size:14px}
+@media(max-width:900px){.hd nav{display:none}.burger{display:block}.hd{padding:0 10px;justify-content:flex-start;gap:6px}.hd .srch{margin-left:auto;margin-right:10px}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+footer.ft{background:#000;color:#fff;padding:46px 116px 40px;font-size:10.67px;line-height:1.6}
+footer.ft b{font-weight:700}
+@media(max-width:900px){footer.ft{padding:36px 27px 50px;font-size:12px}footer.ft p{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+.inf{position:fixed;left:22px;bottom:22px;z-index:40;width:28px;height:28px;opacity:.85}.inf svg{width:100%;height:100%;fill:#202124}
+
+.bn{position:relative;height:483px;background:#000;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.bn img{width:100%;height:78%;object-fit:contain;object-position:center}
+.sl{position:relative;height:751px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;overflow:hidden}
+.stage{position:relative;width:min(540px,92vw);height:540px}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;visibility:hidden}
+.stage img.on{visibility:visible}
+.cta{margin-top:20px;display:inline-block;background:#000;color:#fff;padding:12px 12px;font-size:16px;transition:letter-spacing .35s,padding .35s}
+.cta:hover{padding:12px 26px}
+@media(max-width:900px){.bn{padding-top:64px;height:307px}.bn img{object-fit:contain}.sl{height:500px}.stage{height:340px;width:92vw}}
+</style><style>
+body{opacity:1!important;background:#fff}
+.wrap{padding:0}
+.lab{font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8c8c8c;
+  padding:64px 116px 20px}
+.lab span{color:#a3a3a3;margin-left:10px;letter-spacing:.08em;text-transform:none;font-weight:400}
+footer.ft{direction:ltr}
+.ftrow{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.ftrow p{margin:0}
+.soc{display:flex;align-items:center;gap:22px;flex:none}
+.soc a{display:inline-flex;align-items:center;justify-content:center;color:#fff;opacity:.85;
+  transition:opacity .25s ease}
+.soc a:hover{opacity:1}
+.soc svg{width:17px;height:17px;display:block}
+.soc a.txt{width:auto;height:auto;font-size:10.67px;letter-spacing:.09em;text-transform:uppercase;opacity:.7}
+.soc a.txt:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){
+  .lab{padding:44px 27px 16px}
+  .ftrow{flex-direction:column;align-items:stretch;gap:16px}
+  .soc{justify-content:flex-end;gap:20px}
+  .soc svg{width:17px;height:17px}
+  .soc a.txt{font-size:11.5px}
+}
+</style></head><body><div class="wrap">
+  <p class="lab">Option A<span>icons only</span></p>
+  <footer class="ft">
+  <div class="ftrow">
+    <p><b>HANI AZIZ</b> PRODUCT PHOTOGRAPHER &amp; HIGH-END RETOUCHER <b>All Rights Reserved 2026 &copy;</b></p>
+    <nav class="soc" aria-label="Social links">
+      <a href="https://www.instagram.com/byhaniaziz/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.8"/><circle cx="12" cy="12" r="4.05"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.facebook.com/byhaniaziz" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-7.2h2.4l.36-2.8h-2.76V9.2c0-.8.22-1.35 1.37-1.35h1.47V5.35c-.25-.03-1.13-.11-2.15-.11-2.13 0-3.58 1.3-3.58 3.68v2.08H8.1v2.8h2.41V21h2.89z"/></svg></a>
+    </nav>
+  </div>
+</footer>
+  <p class="lab">Option B<span>icons + terms &amp; privacy</span></p>
+  <footer class="ft">
+  <div class="ftrow">
+    <p><b>HANI AZIZ</b> PRODUCT PHOTOGRAPHER &amp; HIGH-END RETOUCHER <b>All Rights Reserved 2026 &copy;</b></p>
+    <nav class="soc" aria-label="Social links">
+      <a href="https://www.instagram.com/byhaniaziz/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.8"/><circle cx="12" cy="12" r="4.05"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.facebook.com/byhaniaziz" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21v-7.2h2.4l.36-2.8h-2.76V9.2c0-.8.22-1.35 1.37-1.35h1.47V5.35c-.25-.03-1.13-.11-2.15-.11-2.13 0-3.58 1.3-3.58 3.68v2.08H8.1v2.8h2.41V21h2.89z"/></svg></a>
+      <a class="txt" href="#" aria-label="Terms">Terms</a>
+      <a class="txt" href="#" aria-label="Privacy">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</div></body></html>
