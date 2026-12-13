@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share your experience — Hani Aziz</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Leave a few words about working with Hani Aziz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:#000;font-family:"Open Sans",Arial,Helvetica,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;min-height:100vh;
+  display:flex;flex-direction:column}
+a{color:inherit}
+.hd{height:72px;background:#000;display:flex;align-items:center;justify-content:space-between;
+  padding:0 clamp(18px,4vw,40px);flex:none}
+.hd img{height:34px;width:auto;mix-blend-mode:screen;display:block}
+.hd .dom{color:rgba(255,255,255,.62);font-size:9.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+main{width:100%;max-width:720px;margin:0 auto;padding:clamp(40px,5.4vw,76px) clamp(22px,6vw,40px) 0;flex:1 0 auto}
+h1{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:700;
+  font-size:clamp(22px,2.4vw,31px);line-height:1.2;letter-spacing:.045em;text-transform:uppercase;text-align:center}
+.lede{margin:16px auto 0;max-width:44ch;text-align:center;font-size:13.5px;line-height:1.7;color:#4a4a4a}
+form{margin-top:clamp(32px,4.2vw,50px)}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,30px);margin-bottom:clamp(26px,3vw,34px)}
+.fld{display:block;text-align:left}
+.fld>span{display:block;font-size:9.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;margin-bottom:11px}
+.fld input,.fld textarea{display:block;width:100%;border:0;border-bottom:1px solid #111;border-radius:0;
+  background:transparent;color:#000;font-family:"Open Sans",Arial,sans-serif;font-size:15px;line-height:1.5;
+  padding:6px 0 12px;outline:none;appearance:none;-webkit-appearance:none}
+.fld textarea{resize:none;min-height:74px;padding-top:4px}
+.fld input::placeholder,.fld textarea::placeholder{color:#9b9b9b;opacity:1}
+.fld input:focus,.fld textarea:focus{border-bottom-color:#000;box-shadow:0 1px 0 #000}
+.full{margin-bottom:clamp(28px,3.2vw,38px)}
+.rate{display:flex;align-items:center;justify-content:center;gap:30px;margin-bottom:clamp(34px,4vw,46px)}
+.rate .lbl{font-size:9.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+.stars{display:flex;gap:12px}
+.star{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;color:#000;display:block}
+.star svg{width:100%;height:100%;display:block;fill:none;stroke:currentColor;stroke-width:1.3}
+.star.on svg{fill:#000}
+.star:focus-visible{outline:1px solid #000;outline-offset:3px}
+.btn{display:block;margin:0 auto;border:0;background:#000;color:#fff;font-family:"Open Sans",Arial,sans-serif;
+  font-size:10.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;padding:17px 46px;cursor:pointer;
+  transition:letter-spacing .35s,padding .35s,opacity .2s}
+.btn:hover{letter-spacing:.34em;padding:17px 54px}
+.btn[disabled]{opacity:.45;cursor:default}
+.note{margin:18px 0 0;text-align:center;font-size:11px;line-height:1.6;color:#6b6b6b}
+.err{margin:16px 0 0;text-align:center;font-size:12px;line-height:1.6;color:#000;font-weight:600}
+footer{margin:clamp(44px,5.2vw,70px) 0 0;padding:0 22px clamp(32px,4vw,44px);text-align:center;
+  font-size:9.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#7a7a7a;line-height:2}
+footer .role{display:inline}
+/* thank-you state */
+.ty{display:none;text-align:center;padding-top:clamp(50px,8vw,110px)}
+body.sent .ty{display:block}
+body.sent #formWrap{display:none}
+.ty .big{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:700;
+  font-size:clamp(26px,3.2vw,40px);line-height:1.2;letter-spacing:.05em;text-transform:uppercase}
+.ty .msg{margin:22px auto 0;max-width:38ch;font-size:14px;line-height:1.75;color:#3d3d3d}
+.ty .back{display:inline-block;margin-top:clamp(32px,4vw,44px);font-size:10px;font-weight:600;
+  letter-spacing:.28em;text-transform:uppercase;border-bottom:1px solid #000;padding-bottom:4px}
+@media(max-width:760px){
+  .row{grid-template-columns:1fr;gap:clamp(24px,6vw,30px)}
+  .rate{flex-direction:column;align-items:flex-start;gap:12px}
+  .stars{gap:14px}.star{width:28px;height:28px}
+  .btn{width:100%;padding:18px 20px}
+  .btn:hover{letter-spacing:.26em;padding:18px 20px}
+  .hd{height:64px}
+  footer .role{display:none}
+}
+</style>
+</head>
+<body>
+<header class="hd"><img src="data:image/jpeg;base64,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" alt="h."><span class="dom">www.haniaziz.com</span></header>
+
+<main>
+  <div id="formWrap">
+    <h1>Share your experience</h1>
+    <p class="lede">A few lines about working together. Nothing is published without your approval.</p>
+
+    <form id="reviewForm" novalidate>
+      <input type="hidden" name="_subject" value="New client review — haniaziz.com">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="rating" id="ratingField" value="">
+
+      <div class="row">
+        <label class="fld"><span>Company</span><input type="text" name="company" placeholder="Company name" autocomplete="organization" required></label>
+        <label class="fld"><span>Name</span><input type="text" name="name" placeholder="Your name" autocomplete="name" required></label>
+        <label class="fld"><span>Role</span><input type="text" name="role" placeholder="Your role" autocomplete="organization-title"></label>
+      </div>
+      <label class="fld full"><span>Your review</span><textarea name="review" rows="3" placeholder="What was it like working together?" required></textarea></label>
+      <div class="rate"><span class="lbl">Rating (optional)</span><div class="stars" role="radiogroup" aria-label="Rating"><button type="button" class="star" data-v="1" aria-label="1 star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.6l6.1-.8z"/></svg></button><button type="button" class="star" data-v="2" aria-label="2 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.6l6.1-.8z"/></svg></button><button type="button" class="star" data-v="3" aria-label="3 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.6l6.1-.8z"/></svg></button><button type="button" class="star" data-v="4" aria-label="4 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.6l6.1-.8z"/></svg></button><button type="button" class="star" data-v="5" aria-label="5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.8-4.5 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.3 9.6l6.1-.8z"/></svg></button></div></div>
+      <button class="btn" type="submit" id="sendBtn">Send review</button>
+      <p class="note">Goes straight to Hani. Published only if he asks you first.</p>
+      <p class="err" id="errMsg" hidden></p>
+    </form>
+  </div>
+
+  <div class="ty" id="thanks">
+    <p class="big">Thank you.</p>
+    <p class="msg">Your review is with Hani. If he publishes it, it will appear on www.haniaziz.com.</p>
+    <a class="back" href="https://www.haniaziz.com/">Back to the site</a>
+  </div>
+</main>
+
+<footer>Hani Aziz<span class="role"> &middot; Product Photographer &amp; High-End Retoucher</span></footer>
+
+<script>
+(function(){
+  var ENDPOINT = "https://formsubmit.co/ajax/hani.aziz111@gmail.com";
+  var stars = [].slice.call(document.querySelectorAll('.star'));
+  var val = 0;
+  function paint(n){ stars.forEach(function(s,i){ s.classList.toggle('on', i < n); }); }
+  stars.forEach(function(s){
+    s.addEventListener('click', function(){ val = +s.dataset.v; paint(val); document.getElementById('ratingField').value = val ? val + ' / 5' : ''; });
+    s.addEventListener('mouseenter', function(){ paint(+s.dataset.v); });
+  });
+  var starsBox = document.querySelector('.stars');
+  if (starsBox) starsBox.addEventListener('mouseleave', function(){ paint(val); });
+
+  var form = document.getElementById('reviewForm');
+  var btn = document.getElementById('sendBtn');
+  var err = document.getElementById('errMsg');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.hidden = true;
+    var data = new FormData(form);
+    var review = (data.get('review') || '').trim();
+    var company = (data.get('company') || '').trim();
+    var name = (data.get('name') || '').trim();
+    if (!company || !name || review.length < 10) {
+      err.textContent = 'Please add your company, your name and a few lines of review.';
+      err.hidden = false;
+      return;
+    }
+    if (!val) data.delete('rating');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: data
+    }).then(function(r){ return r.json().catch(function(){ return {success:true}; }); })
+      .then(function(res){
+        if (res && (res.success === false || res.success === 'false')) throw new Error('rejected');
+        document.body.classList.add('sent');
+        window.scrollTo(0,0);
+      })
+      .catch(function(){
+        btn.disabled = false;
+        btn.textContent = 'Send review';
+        err.textContent = 'That did not go through. Please try again, or message Hani directly.';
+        err.hidden = false;
+      });
+  });
+})();
+</script>
+</body>
+</html>
